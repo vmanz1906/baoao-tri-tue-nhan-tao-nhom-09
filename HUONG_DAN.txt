@@ -1,0 +1,11 @@
+CÀI ĐẶT:   pip install scikit-learn pandas matplotlib streamlit
+CHẠY:      python sv1_kham_pha.py        (SV1)
+           python sv2_thieu_du_lieu.py   (SV2)
+           python sv3_logistic_svm.py    (SV3)
+           python sv4_cay_rung.py        (SV4)
+           python sv5_danh_gia.py        (SV5)
+           streamlit run app.py          (SV5 - ứng dụng demo)
+Kết quả (biểu đồ, bảng) được ghi vào thư mục ket_qua.
+Lưu ý: chung.py là phần dùng chung. Đổi chung.py hoặc random_state sẽ làm đổi số liệu của cả nhóm,
+nên cần báo cho nhau trước khi sửa.
+Dữ liệu: UCI Heart Disease (CC BY 4.0), https://doi.org/10.24432/C52P4X
